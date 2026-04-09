@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry Abdullah </title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffd6e8,#ffc0cb,#ffb6c1);
+    font-family: 'Segoe UI', sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    position:relative;
+}
+
+h1{
+    color:#ff4d88;
+    font-size:40px;
+}
+
+p{
+    font-size:22px;
+    color:#444;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    background:#ff69b4;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff3c9e;
+}
+
+/* bows */
+.bow{
+    position:absolute;
+    font-size:40px;
+    animation:float 6s infinite linear;
+}
+
+.bow:nth-child(1){left:10%; top:0;}
+.bow:nth-child(2){left:80%; top:10%;}
+.bow:nth-child(3){left:20%; top:80%;}
+.bow:nth-child(4){left:90%; top:70%;}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-20px)}
+    100%{transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bow">🎀</div>
+<div class="bow">🎀</div>
+<div class="bow">🎀</div>
+<div class="bow">🎀</div>
+
+<div class="container">
+    <h1>I'm Sorry Abdullah Ijaz ME 4TH SEMESTER  💗</h1>
+    <p>It won't happen again.</p>
+    <button onclick="showMessage()">Click if you forgive me</button>
+</div>
+
+<script>
+function showMessage(){
+    alert("khafa na ho naaa bestie ho na ap :)dumb hojati hun 💕");
+}
+</script>
+
+</body>
+</html>
